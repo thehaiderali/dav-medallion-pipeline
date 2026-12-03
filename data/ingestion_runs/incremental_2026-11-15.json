@@ -1,0 +1,13 @@
+{
+  "load_type": "incremental",
+  "process_date": "2026-11-15",
+  "start": "2026-11-15",
+  "end_exclusive": "2026-11-16",
+  "rows": 0,
+  "tickers_requested": 503,
+  "missing_tickers": [],
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "raw_file": "incremental/2026-11-15/data.jsonl",
+  "status": "SKIPPED",
+  "extracted_at": "2026-12-03T23:54:58.895693+00:00"
+}
