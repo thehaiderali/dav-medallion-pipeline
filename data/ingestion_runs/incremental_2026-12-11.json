@@ -1,0 +1,17 @@
+{
+  "load_type": "incremental",
+  "process_date": "2026-12-11",
+  "start": "2026-12-11",
+  "end_exclusive": "2026-12-12",
+  "rows": 500,
+  "tickers_requested": 503,
+  "missing_tickers": [
+    "AES",
+    "KVUE",
+    "TECH"
+  ],
+  "sha256": "707a6a9650e12a4657e109d77ae51af75aee34696337adda0b926a8b4d5067b7",
+  "raw_file": "incremental/2026-12-11/data.jsonl",
+  "status": "SUCCESS",
+  "extracted_at": "2026-12-29T06:01:19.036093+00:00"
+}
